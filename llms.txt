@@ -1,0 +1,23 @@
+# flippr.
+
+> App de treino feito no Brasil: registre sua rotina de exercícios, poste a foto do treino e acompanhe os amigos, sem competição. Bom pra quem está começando.
+
+flippr. é uma rede social de treino para iPhone (iOS 17+), feita no Brasil por Rafael Prado. Grátis, com Pro opcional de pagamento único. Em Open Beta: https://testflight.apple.com/join/yY4U25a5
+
+## Páginas
+
+- [Início](https://flippr.com.br/)
+- [Como começar a treinar e manter a rotina](https://flippr.com.br/comecar-a-treinar.html): Guia curto para iniciantes: quanto treinar por semana, como montar uma rotina de exercícios e como não desistir.
+- [English](https://flippr.com.br/en/)
+
+## Dúvidas
+
+- O flippr. é um app de quê? De treino, para iPhone. Você registra o que fez e acompanha os amigos. Não monta ficha.
+- O app é grátis? Sim. O Pro é opcional e pago uma vez só.
+- Preciso postar todo treino? Não. Você escolhe quais vão pra pilha.
+- Quem vê as minhas fotos? Só o que você posta, por 48 h, na sua cidade. O histórico é só seu.
+- Tem para Android? Primeiro no iPhone (iOS 17+). Android em desenvolvimento.
+- Como apago minha conta? Perfil → Conta e privacidade → Excluir minha conta. Apaga perfil e fotos.
+- Funciona no iPhone Duo? Sim, fechado, aberto ou em pé na mesa.
+- Como criar uma rotina de treinos? Escolha dias fixos, comece leve e registre cada treino. Veja o guia pra começar.
+- Estou começando a treinar. Serve pra mim? Sim. Não tem ranking nem comparação: o que vale é aparecer.
